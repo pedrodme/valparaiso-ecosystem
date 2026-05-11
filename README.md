@@ -2,7 +2,7 @@
 
 Diagnóstico Fase 1 aplicando la metodología **ANDE Ecosystem Diagnostic Toolkit (Segunda Edición, 2025)** al ecosistema emprendedor de Gran Valparaíso (Valparaíso + Viña del Mar + Concón + Quilpué + Villa Alemana, ~0.95M habitantes).
 
-**🌐 Landing público:** https://pedrodme.github.io/valparaiso-ecosystem/
+**🌐 Landing público:** https://ande-aspen.github.io/valparaiso-ecosystem/
 
 ## Resumen
 
@@ -55,4 +55,4 @@ Contenido publicado bajo **Creative Commons Attribution 4.0 International (CC BY
 
 ## Contacto
 
-Para colaborar, sugerir correcciones o iniciar una Fase 2 del diagnóstico, abre un [issue](https://github.com/pedrodme/valparaiso-ecosystem/issues) en este repositorio.
+Para colaborar, sugerir correcciones o iniciar una Fase 2 del diagnóstico, abre un [issue](https://github.com/ande-aspen/valparaiso-ecosystem/issues) en este repositorio.
